@@ -2,10 +2,10 @@
   "name": "tinylearn-website",
   "version": "1.0.0",
   "private": true,
-  "description": "Marketing website for TinyLearn — kids learning app for ages 2-8 (English, Hindi, Marathi).",
+  "description": "Marketing website for TinyLearn \u2014 kids learning app for ages 2-8 (English, Hindi, Marathi).",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build --webpack",
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit"
